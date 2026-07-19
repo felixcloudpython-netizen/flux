@@ -522,6 +522,26 @@
   .info-card{border:1px solid var(--grey-mid);border-radius:10px;padding:22px;}
   .info-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:40px;}
   .info-cta{border-top:1px solid var(--grey-mid);padding-top:24px;}
+  .brand-hero{text-align:center;margin-bottom:8px;}
+  .brand-mark{margin-bottom:8px;}
+  .brand-mark svg{display:inline-block;}
+  .brand-slogan{
+    font-size:22px;font-weight:800;font-style:italic;color:var(--black);
+    letter-spacing:-0.01em;margin-bottom:24px;line-height:1.4;
+  }
+  .meaning-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:8px 0 32px;}
+  .meaning-card{border:1px solid var(--grey-mid);border-radius:10px;padding:22px;}
+  .meaning-card .num{
+    display:block;font-size:12px;font-weight:800;letter-spacing:0.06em;
+    color:var(--accent);margin-bottom:8px;
+  }
+  .meaning-card h3{font-size:16px;font-weight:800;margin-bottom:8px;text-transform:none;letter-spacing:0;}
+  .meaning-card p{font-size:13.5px;color:#555;line-height:1.7;margin-bottom:0;}
+  @media (max-width:640px){
+    .meaning-grid{grid-template-columns:1fr;}
+    .brand-slogan{font-size:18px;}
+    .brand-mark svg{width:160px;height:94px;}
+  }
   .btn-choose-inline{display:inline-block;width:auto;padding:10px 24px;}
   @media (max-width:640px){
     .info-cards, .info-pillars{grid-template-columns:1fr;}
@@ -566,7 +586,6 @@
   </div>
   <div class="suggest-strip">
     <a href="flux-demo.html#products" data-vi="SẢN PHẨM" data-en="PRODUCTS">SẢN PHẨM</a>
-    <a href="shop.html" data-vi="CỬA HÀNG" data-en="SHOP">CỬA HÀNG</a>
     <a href="customer-care.html" data-vi="CHĂM SÓC KHÁCH HÀNG" data-en="CUSTOMER CARE">CHĂM SÓC KHÁCH HÀNG</a>
     <a href="about-flux.html" data-vi="VỀ FLUX" data-en="ABOUT FLUX">VỀ FLUX</a>
     <a href="#" id="navOpenFaq" data-vi="CÂU HỎI THƯỜNG GẶP" data-en="FAQ">CÂU HỎI THƯỜNG GẶP</a>
@@ -605,13 +624,6 @@
     </ul>
   </div>
   <div class="side-menu-section">
-    <h4 data-vi="Cửa hàng" data-en="Shop">Cửa hàng</h4>
-    <ul>
-      <li><a href="shop.html" data-vi="Hệ thống cửa hàng" data-en="Store Locations">Hệ thống cửa hàng</a></li>
-      <li><a href="#" data-open-chat="trackOrder" data-vi="Kiểm tra đơn hàng" data-en="Track Order">Kiểm tra đơn hàng</a></li>
-    </ul>
-  </div>
-  <div class="side-menu-section">
     <h4 data-vi="Chăm sóc khách hàng" data-en="Customer Care">Chăm sóc khách hàng</h4>
     <ul>
       <li><a href="customer-care.html" data-vi="Chính sách vận chuyển" data-en="Shipping Policy">Chính sách vận chuyển</a></li>
@@ -632,7 +644,7 @@
     <ul>
       <li><a href="#" data-open-chat="sizeGuide" data-vi="Hướng dẫn chọn size" data-en="Sizing Guide">Hướng dẫn chọn size</a></li>
       <li><a href="#" data-open-chat="returnPolicy" data-vi="Chính sách đổi trả" data-en="Return Policy">Chính sách đổi trả</a></li>
-      <li><a href="#" data-open-chat="trackOrder" data-vi="Kiểm tra đơn hàng" data-en="Track My Order">Kiểm tra đơn hàng</a></li>
+      <li><a href="shop.html" data-vi="Kiểm tra đơn hàng" data-en="Track My Order">Kiểm tra đơn hàng</a></li>
     </ul>
   </div>
 </aside>
@@ -644,24 +656,38 @@
     <span data-vi="Về FLUX" data-en="About FLUX">Về FLUX</span>
   </div>
   <section class="info-page">
-    <h1 data-vi="Về FLUX" data-en="About FLUX">Về FLUX</h1>
-    <p data-vi="FLUX là thương hiệu thời trang streetwear tối giản, ra đời tại TP.HCM với mong muốn mang đến những thiết kế bền, đơn giản và dễ phối đồ cho nhịp sống năng động của người trẻ Việt Nam." data-en="FLUX is a minimalist streetwear brand born in Ho Chi Minh City, built around durable, simple, easy-to-style pieces for the active lifestyle of young Vietnamese.">FLUX là thương hiệu thời trang streetwear tối giản, ra đời tại TP.HCM với mong muốn mang đến những thiết kế bền, đơn giản và dễ phối đồ cho nhịp sống năng động của người trẻ Việt Nam.</p>
-    <p data-vi="Từ áo thun, hoodie đến giày dép và phụ kiện, mỗi sản phẩm của FLUX đều được chọn lọc chất liệu kỹ càng và sản xuất tại Việt Nam." data-en="From tees and hoodies to shoes and accessories, every FLUX product uses carefully sourced materials and is produced in Vietnam.">Từ áo thun, hoodie đến giày dép và phụ kiện, mỗi sản phẩm của FLUX đều được chọn lọc chất liệu kỹ càng và sản xuất tại Việt Nam.</p>
+    <div class="brand-hero">
+      <div class="brand-mark">
+        <svg viewBox="0 0 220 130" width="200" height="118" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 26 Q 32.5 9, 55 26 T 100 26 T 145 26 T 190 26 T 210 26"
+                fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="110" y="80" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="34" letter-spacing="2" fill="#111111">FLUX</text>
+          <path d="M10 106 Q 32.5 89, 55 106 T 100 106 T 145 106 T 190 106 T 210 106"
+                fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
 
-    <div class="info-pillars">
-      <div>
-        <h3 data-vi="Chất lượng" data-en="Quality">Chất lượng</h3>
-        <p style="margin-bottom:0;" data-vi="Chất liệu cotton cao cấp, kiểm định kỹ trước khi lên kệ." data-en="Premium cotton, carefully quality-checked before launch.">Chất liệu cotton cao cấp, kiểm định kỹ trước khi lên kệ.</p>
+      <h1 data-vi="Về FLUX" data-en="About FLUX">Về FLUX</h1>
+      <div class="brand-slogan" data-vi="Như nước — mềm mại mà mạnh mẽ." data-en="Like water — soft, yet strong.">Như nước — mềm mại mà mạnh mẽ.</div>
+    </div>
+
+    <p data-vi="FLUX không chỉ là một cái tên. Trong tiếng Latin, “flux” nghĩa là dòng chảy — và đó chính là tinh thần của chúng tôi. Như nước, FLUX luôn linh hoạt, sẵn sàng thích nghi với mọi hình dáng, mọi hoàn cảnh, không bao giờ đứng yên hay bị bó buộc trong một khuôn mẫu." data-en="FLUX is more than a name. In Latin, “flux” means flow — and that's exactly our spirit. Like water, FLUX is always flexible, ready to adapt to any shape, any situation, never standing still or boxed into one mold.">FLUX không chỉ là một cái tên. Trong tiếng Latin, “flux” nghĩa là dòng chảy — và đó chính là tinh thần của chúng tôi. Như nước, FLUX luôn linh hoạt, sẵn sàng thích nghi với mọi hình dáng, mọi hoàn cảnh, không bao giờ đứng yên hay bị bó buộc trong một khuôn mẫu.</p>
+    <p data-vi="Nhưng nước cũng có thể bào mòn đá, cuốn trôi mọi thứ trên đường đi. Đằng sau vẻ mềm mại ấy là một sức mạnh bền bỉ — đó là tinh thần thứ hai của FLUX: mềm mại nhưng không hề yếu đuối, linh hoạt nhưng luôn kiên định với bản sắc riêng." data-en="But water can also carve through stone, sweeping away everything in its path. Behind that softness lies a quiet, relentless strength — the second spirit of FLUX: soft, but never weak; flexible, yet always true to its own identity.">Nhưng nước cũng có thể bào mòn đá, cuốn trôi mọi thứ trên đường đi. Đằng sau vẻ mềm mại ấy là một sức mạnh bền bỉ — đó là tinh thần thứ hai của FLUX: mềm mại nhưng không hề yếu đuối, linh hoạt nhưng luôn kiên định với bản sắc riêng.</p>
+
+    <div class="meaning-grid">
+      <div class="meaning-card">
+        <span class="num">01</span>
+        <h3 data-vi="Linh hoạt" data-en="Adaptive">Linh hoạt</h3>
+        <p data-vi="Như nước, FLUX thích nghi với mọi hình dáng, mọi hoàn cảnh — không ngừng vận động, không bao giờ bị bó buộc." data-en="Like water, FLUX adapts to any shape, any situation — always in motion, never boxed in.">Như nước, FLUX thích nghi với mọi hình dáng, mọi hoàn cảnh — không ngừng vận động, không bao giờ bị bó buộc.</p>
       </div>
-      <div>
-        <h3 data-vi="Tối giản" data-en="Minimalism">Tối giản</h3>
-        <p style="margin-bottom:0;" data-vi="Thiết kế gọn gàng, dễ phối, không theo trào lưu ngắn hạn." data-en="Clean designs, easy to style, built to last beyond trends.">Thiết kế gọn gàng, dễ phối, không theo trào lưu ngắn hạn.</p>
-      </div>
-      <div>
-        <h3 data-vi="Cộng đồng" data-en="Community">Cộng đồng</h3>
-        <p style="margin-bottom:0;" data-vi="Đồng hành cùng cộng đồng streetwear và các nghệ sĩ local Việt Nam." data-en="Built alongside Vietnam's streetwear community and local artists.">Đồng hành cùng cộng đồng streetwear và các nghệ sĩ local Việt Nam.</p>
+      <div class="meaning-card">
+        <span class="num">02</span>
+        <h3 data-vi="Mạnh mẽ" data-en="Strong">Mạnh mẽ</h3>
+        <p data-vi="Mềm mại bên ngoài, bền bỉ bên trong. Sức mạnh của FLUX đến từ sự kiên định giữa mọi biến chuyển." data-en="Soft on the outside, resilient within. FLUX's strength comes from staying true amid every change.">Mềm mại bên ngoài, bền bỉ bên trong. Sức mạnh của FLUX đến từ sự kiên định giữa mọi biến chuyển.</p>
       </div>
     </div>
+
+    <p data-vi="Từ áo thun, hoodie đến giày dép và phụ kiện, mỗi sản phẩm của FLUX đều mang tinh thần đó — dễ phối, dễ thích nghi với mọi phong cách, nhưng vẫn đủ chất và bền bỉ để đồng hành cùng bạn trong mọi chuyển động." data-en="From tees and hoodies to shoes and accessories, every FLUX product carries that same spirit — easy to style, adaptable to any look, yet substantial and durable enough to move with you through everything.">Từ áo thun, hoodie đến giày dép và phụ kiện, mỗi sản phẩm của FLUX đều mang tinh thần đó — dễ phối, dễ thích nghi với mọi phong cách, nhưng vẫn đủ chất và bền bỉ để đồng hành cùng bạn trong mọi chuyển động.</p>
 
     <div class="info-cta">
       <p style="margin-bottom:4px;" data-vi="CÔNG TY TNHH FLUX GROUP" data-en="FLUX GROUP CO., LTD.">CÔNG TY TNHH FLUX GROUP</p>
